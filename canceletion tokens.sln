@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "canceletion tokens", "canceletion tokens\canceletion tokens.csproj", "{FF8F2AEE-A229-4B9F-9CF0-204F6F0D52BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF8F2AEE-A229-4B9F-9CF0-204F6F0D52BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF8F2AEE-A229-4B9F-9CF0-204F6F0D52BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF8F2AEE-A229-4B9F-9CF0-204F6F0D52BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF8F2AEE-A229-4B9F-9CF0-204F6F0D52BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {965F2BD4-1860-4D5D-A863-9161CC19E49A}
+	EndGlobalSection
+EndGlobal
